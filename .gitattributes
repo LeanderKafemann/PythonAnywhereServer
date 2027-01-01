@@ -4,5 +4,8 @@
 
 *.py linguist-language=Python
 *.py linguist-detectable=true
+*.py linguist-documentation=false
+
 *.sh linguist-language=Bash
 *.sh linguist-detectable=true
+*.sh linguist-documentation=false
